@@ -1,6 +1,6 @@
 # Weekly AI Trending —— 每周 AI 趋势项目 Top 10
 
-> **数据口径：** 本清单基于 GitHub Trending 的 **本周（weekly）** 页面于 **2026-11-22** 抓取到的项目，并筛选 AI、AI Agent、LLM、MCP 或与 AI 开发流程密切相关的条目。GitHub Trending 并没有"AI 分类的官方全站前十"接口；下面的编号仅为本次筛选后的展示顺序，并非全站精确排名。
+> **数据口径：** 本清单基于 GitHub Trending 的 **本周（weekly）** 页面于 **2026-11-29** 抓取到的项目，并筛选 AI、AI Agent、LLM、MCP 或与 AI 开发流程密切相关的条目。GitHub Trending 并没有"AI 分类的官方全站前十"接口；下面的编号仅为本次筛选后的展示顺序，并非全站精确排名。
 >
 > **视频说明：** 只有能够直接确认与项目对应的官方或热门视频才应当列入；本次抓取未逐项验证到可靠的直接视频地址，因此不附加 YouTube 链接，以避免误导。
 
@@ -10,16 +10,16 @@
 
 | 排名 | 项目 | Star 数 |
 | --- | --- | ---: |
-| 1 | [anthropics/skills](https://github.com/anthropics/skills) | 198,730 |
-| 2 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 119,671 |
-| 3 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 73,671 |
-| 4 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | 53,312 |
-| 5 | [meta/astryx](https://github.com/meta/astryx) | 32,007 |
-| 6 | [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) | 21,132 |
-| 7 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 22,010 |
-| 8 | [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco) | 18,385 |
-| 9 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | 14,276 |
-| 10 | [milind-soni/OpenMAICBot](https://github.com/milind-soni/OpenMAICBot) | — |
+| 1 | [anthropics/skills](https://github.com/anthropics/skills) | 202,116 |
+| 2 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | 157,459 |
+| 3 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 59,767 |
+| 4 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 57,151 |
+| 5 | [dream-num/univer](https://github.com/dream-num/univer) | 32,104 |
+| 6 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | 22,119 |
+| 7 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | 15,625 |
+| 8 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 14,055 |
+| 9 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | 11,690 |
+| 10 | [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) | 21,000 |
 
 ---
 
@@ -33,63 +33,47 @@ Anthropic 官方维护的技能库项目，提供一系列可复用的 AI Agent 
 
 ---
 
-### 2. Agent Skills by Addy Osmani
+### 2. Claude Code
 
-**项目链接：** [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
+**项目链接：** [anthropics/claude-code](https://github.com/anthropics/claude-code)
 
-Google Chrome 工程师 addyosmani 开源的 AI 编程技能库。内容覆盖需求澄清、Code Review、测试编写、Git 提交等多个阶段，为 Codex、Claude Code 等智能体提供可复用的工程能力模块，帮助团队建立更规范的开发流程。项目强调生产级质量标准和团队协作实践。
-
----
-
-### 3. Daily Stock Analysis
-
-**项目链接：** [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
-
-LLM 驱动的多市场股票智能分析系统。提供多源行情数据、实时新闻追踪、决策看板生成和自动推送功能，支持零成本定时运行。项目集成了多种金融数据 API 和自然语言处理能力，适合量化交易研究和投资决策辅助场景。
+Claude Code 是 Anthropic 推出的终端型编码助手。它可理解代码库结构，并通过自然语言指令执行代码修改、调试、解释和 Git 工作流操作。项目适合希望在命令行中快速交互、减少重复操作的开发者，可作为日常编程的辅助工具。
 
 ---
 
-### 4. Vercel Labs Agent Browser
+### 3. Chrome DevTools MCP
 
-**项目链接：** [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
+**项目链接：** [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 
-Vercel Labs 推出的浏览器自动化 CLI 工具，专为 AI Agent 设计。它提供标准化的浏览器交互界面，支持网页导航、元素定位、表单填写等操作，让 AI Agent 能够像人类一样使用浏览器完成任务。适合需要浏览器自动化能力的 AI 应用开发。
-
----
-
-### 5. Meta Astryx
-
-**项目链接：** [meta/astryx](https://github.com/meta/astryx)
-
-Meta 开源的可定制设计系统，完全适配 AI Agent 工作流。项目提供了一套完整的 UI 组件和设计 token，支持通过自然语言指令动态生成和调整界面布局。适合快速原型开发和 AI 驱动的可视化应用构建。
+Chrome DevTools 的 Model Context Protocol (MCP) 服务器，为编码 Agent 提供浏览器调试能力。支持页面检查、网络监控、性能分析和控制台日志读取，帮助 AI Agent 理解网页运行状态并辅助前端开发和调试。
 
 ---
 
-### 6. Claude Quickstarts
+### 4. Open Code Review
 
-**项目链接：** [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts)
+**项目链接：** [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
 
-Anthropic 官方提供的 Claude 快速入门项目集合。包含多个实用示例和模板代码，帮助开发者快速上手 Claude API 并构建可部署的应用程序。项目覆盖了不同编程语言和应用场景，是学习 AI 集成的理想起点。
-
----
-
-### 7. Elephant Goldfish Model
-
-**项目链接：** [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)
-
-Google 开源的大模型插件框架，专注于设计和审查软件系统的 Agent 协作。该项目展示了如何通过插件化架构提升大模型在软件工程任务中的推理能力和知识密度，适合对 AI 辅助设计感兴趣的开发者与研究人员参考。
+阿里巴巴开源的代码审查工具，采用确定性流水线与 LLM Agent 相结合的混合架构。提供精确到代码行的评论、多语言规则和面向规模化工程实践的审查能力，可帮助团队在自动化质量检查之外引入大模型辅助的上下文分析。
 
 ---
 
-### 8. MuJoCo
+### 5. Univer
 
-**项目链接：** [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco)
+**项目链接：** [dream-num/univer](https://github.com/dream-num/univer)
 
-MuJoCo (Multi-Joint dynamics with Contact) 是 DeepMind 开发的物理仿真引擎，广泛用于强化学习和机器人控制研究。它支持高保真度的物理模拟、接触动力学和复杂机械系统建模，是 AI 研究人员探索智能体学习算法的重要工具平台。
+Univer 是一个开源的 AI 办公 SDK，支持电子表格、文档编辑、图表可视化等办公场景。项目将编辑、计算、协作和文件处理功能打包成可嵌入的 SDK，让人类和 AI Agent 都能使用现代办公工具，适合构建智能化企业应用。
 
 ---
 
-### 9. Plan Notator
+### 6. AG-UI Protocol
+
+**项目链接：** [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
+
+AG-UI (Agent-User Interaction Protocol) 是一个开放协议，旨在将 AI Agent 无缝集成到前端应用程序中。项目定义了标准化的 Agent 交互界面规范，支持事件流、工具调用和状态管理，让开发者能够轻松构建与 AI 对话的 Web 应用。
+
+---
+
+### 7. Plan Notator
 
 **项目链接：** [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
 
@@ -97,20 +81,36 @@ MuJoCo (Multi-Joint dynamics with Contact) 是 DeepMind 开发的物理仿真引
 
 ---
 
-### 10. OpenMAICBot
+### 8. Stitch Skills
 
-**项目链接：** [milind-soni/OpenMAICBot](https://github.com/milind-soni/OpenMAICBot)
+**项目链接：** [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
 
-OpenMAICBot 是一个面向教育和研究的 AI 对话机器人框架。项目目前处于早期开发阶段，公开仓库中尚未提供详细的描述文档。预计将支持多轮对话、知识检索和个性化回复等功能，可用于构建智能客服、虚拟助手和教育辅导系统。
+Stitch Skills 是一个为 Stitch MCP 服务器设计的 Agent 技能库。每个技能遵循 Agent Skills 开放标准，可兼容多种编码智能体。项目提供了文档搜索、代码生成和数据分析等实用技能模块。
+
+---
+
+### 9. Modern Web Guidance
+
+**项目链接：** [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)
+
+Google Chrome 团队维护的 Web 最佳实践指南，帮助编码 Agent 保持对最新 Web 技术标准的了解。项目涵盖性能优化、可访问性、安全实践和现代 CSS/JS 特性，是构建高质量 Web 应用的参考手册。
+
+---
+
+### 10. Claude Quickstarts
+
+**项目链接：** [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts)
+
+Anthropic 官方提供的 Claude 快速入门项目集合。包含多个实用示例和模板代码，帮助开发者快速上手 Claude API 并构建可部署的应用程序。项目覆盖了不同编程语言和应用场景，是学习 AI 集成的理想起点。
 
 ---
 
 ### 说明
 
-- 内容依据 2026-11-22 的 GitHub Trending 本周页面及各仓库公开描述整理；趋势榜单与仓库内容会快速变化。
+- 内容依据 2026-11-29 的 GitHub Trending 本周页面及各仓库公开描述整理；趋势榜单与仓库内容会快速变化。
 - 每项均提供 20–500 字中文概述、项目 GitHub 链接及 Star 数。
 - 未经可靠逐项核验的 YouTube 链接已省略；欢迎通过 Issue 或 Pull Request 补充经验证的官方演示或热门视频。
-- ⚠️ OpenMAICBot 项目详细信息暂缺，欢迎贡献者完善。
+- Star 数来源于 GitHub API 认证请求，可能与实时数据略有出入。
 
 ---
 
