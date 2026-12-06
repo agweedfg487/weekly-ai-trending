@@ -10,98 +10,98 @@
 
 | 排名 | 项目 | Star 数 |
 | --- | --- | ---: |
-| 1 | [anthropics/skills](https://github.com/anthropics/skills) | 202,116 |
-| 2 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | 157,459 |
-| 3 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 59,767 |
-| 4 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 57,151 |
-| 5 | [dream-num/univer](https://github.com/dream-num/univer) | 32,104 |
-| 6 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | 22,119 |
-| 7 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | 15,625 |
-| 8 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 14,055 |
-| 9 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | 11,690 |
-| 10 | [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) | 21,000 |
+| 1 | [obra/superpowers](https://github.com/obra/superpowers) | 333,583 |
+| 2 | [stablyai/orca](https://github.com/stablyai/orca) | 159,274 |
+| 3 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 135,392 |
+| 4 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 81,242 |
+| 5 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 79,737 |
+| 6 | [p-e-w/heretic](https://github.com/p-e-w/heretic) | 45,833 |
+| 7 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 35,699 |
+| 8 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 22,484 |
+| 9 | [cursor/plugins](https://github.com/cursor/plugins) | 22,016 |
+| 10 | [thesysdev/openui](https://github.com/thesysdev/openui) | 18,721 |
 
 ---
 
 ## 项目详情
 
-### 1. Anthropic Skills
+### 1. Superpowers
 
-**项目链接：** [anthropics/skills](https://github.com/anthropics/skills)
+**项目链接：** [obra/superpowers](https://github.com/obra/superpowers)
 
-Anthropic 官方维护的技能库项目，提供一系列可复用的 AI Agent 技能定义。这些技能涵盖代码审查、文档生成、架构设计等开发任务，可直接集成到 Claude Code、Cursor 等 AI 编码助手中。项目强调生产级工程实践，适合希望构建可靠 AI 辅助开发流程的团队使用。
-
----
-
-### 2. Claude Code
-
-**项目链接：** [anthropics/claude-code](https://github.com/anthropics/claude-code)
-
-Claude Code 是 Anthropic 推出的终端型编码助手。它可理解代码库结构，并通过自然语言指令执行代码修改、调试、解释和 Git 工作流操作。项目适合希望在命令行中快速交互、减少重复操作的开发者，可作为日常编程的辅助工具。
+Superpowers 是一个 Agent 技能框架和软件开发方法论。它将复杂的开发任务分解为可执行的技能单元，支持 Claude Code、Codex 等主流编码智能体。项目强调"先研究、后实现"的工程实践，帮助团队将最佳开发流程转化为可复用的 Agent 能力。
 
 ---
 
-### 3. Chrome DevTools MCP
+### 2. Orca
 
-**项目链接：** [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+**项目链接：** [stablyai/orca](https://github.com/stablyai/orca)
 
-Chrome DevTools 的 Model Context Protocol (MCP) 服务器，为编码 Agent 提供浏览器调试能力。支持页面检查、网络监控、性能分析和控制台日志读取，帮助 AI Agent 理解网页运行状态并辅助前端开发和调试。
-
----
-
-### 4. Open Code Review
-
-**项目链接：** [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
-
-阿里巴巴开源的代码审查工具，采用确定性流水线与 LLM Agent 相结合的混合架构。提供精确到代码行的评论、多语言规则和面向规模化工程实践的审查能力，可帮助团队在自动化质量检查之外引入大模型辅助的上下文分析。
+Orca 是一个面向并行 Agent 队列的 Agent Development Environment（ADE）。它允许用户使用自己的订阅运行多个编码 Agent，支持桌面、移动端和远程运行时。项目适合需要同时管理多个编码任务、观察执行进度并协调子 Agent 的开发者或团队。
 
 ---
 
-### 5. Univer
+### 3. Awesome Design MD
 
-**项目链接：** [dream-num/univer](https://github.com/dream-num/univer)
+**项目链接：** [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
 
-Univer 是一个开源的 AI 办公 SDK，支持电子表格、文档编辑、图表可视化等办公场景。项目将编辑、计算、协作和文件处理功能打包成可嵌入的 SDK，让人类和 AI Agent 都能使用现代办公工具，适合构建智能化企业应用。
-
----
-
-### 6. AG-UI Protocol
-
-**项目链接：** [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
-
-AG-UI (Agent-User Interaction Protocol) 是一个开放协议，旨在将 AI Agent 无缝集成到前端应用程序中。项目定义了标准化的 Agent 交互界面规范，支持事件流、工具调用和状态管理，让开发者能够轻松构建与 AI 对话的 Web 应用。
+VoltAgent 开源的 AI 设计文件集合，收录了多个知名品牌设计系统的 DESIGN.md 文件。开发者只需将设计文件放入项目中，编码 Agent 即可自动匹配并生成相应的 UI。项目适合希望快速实现品牌风格一致性的 Web 应用开发场景。
 
 ---
 
-### 7. Plan Notator
+### 4. Last 30 Days Skill
 
-**项目链接：** [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
+**项目链接：** [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 
-计划执行跟踪和可视化工具，帮助团队管理软件开发任务和迭代进度。项目集成了 GitHub Issues、PR 管理和里程碑追踪功能，适合敏捷开发团队的日常规划和协作需求。提供清晰的进展视图和自动化状态更新。
-
----
-
-### 8. Stitch Skills
-
-**项目链接：** [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
-
-Stitch Skills 是一个为 Stitch MCP 服务器设计的 Agent 技能库。每个技能遵循 Agent Skills 开放标准，可兼容多种编码智能体。项目提供了文档搜索、代码生成和数据分析等实用技能模块。
+号称"排名第一的 Agent 社交搜索引擎"，该项目为 AI Agent 提供跨平台研究能力。Agent 可通过该技能搜索 Reddit、X、YouTube、TikTok、Hacker News、Polymarket 等 15+ 信息源，获取最近 30 天内关于任何主题的热门讨论和趋势。适合需要实时信息聚合和市场调研的场景。
 
 ---
 
-### 9. Modern Web Guidance
+### 5. Diagram Design
 
-**项目链接：** [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)
+**项目链接：** [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
 
-Google Chrome 团队维护的 Web 最佳实践指南，帮助编码 Agent 保持对最新 Web 技术标准的了解。项目涵盖性能优化、可访问性、安全实践和现代 CSS/JS 特性，是构建高质量 Web 应用的参考手册。
+cathrynlavery 开源的编辑级图表设计工具集，支持 Claude Code、Codex、GitHub Copilot、Cursor 等 7 种主流 AI 编码工具。提供 54 种图表类型，输出自包含的 HTML + SVG 格式，无需外部依赖。适合需要快速生成专业图表的文档编写和数据可视化场景。
 
 ---
 
-### 10. Claude Quickstarts
+### 6. Heretic
 
-**项目链接：** [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts)
+**项目链接：** [p-e-w/heretic](https://github.com/p-e-w/heretic)
 
-Anthropic 官方提供的 Claude 快速入门项目集合。包含多个实用示例和模板代码，帮助开发者快速上手 Claude API 并构建可部署的应用程序。项目覆盖了不同编程语言和应用场景，是学习 AI 集成的理想起点。
+Heretic 是一个无训练的语言模型修改工具，用于移除审查限制、抑制低质量输出和减少谄媚性回复。项目通过模型权重调整实现行为优化，适合需要定制 LLM 输出风格的开发者和研究者。
+
+---
+
+### 7. Claude BugHunter
+
+**项目链接：** [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
+
+Claude BugHunter 是一个专为 Claude Code 设计的 bug 查找和红队测试技能包。包含 85 个技能、16 个斜杠命令和 681 个已披露报告模式，覆盖 24 种漏洞类型。项目适合安全测试和代码审计场景。
+
+---
+
+### 8. AutoClip
+
+**项目链接：** [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
+
+AutoClip 是一个开源的 AI 视频剪辑工具，提供本地优先的 MCP 服务器支持。用户只需输入一个链接，即可自动将播客、访谈、课程等长视频剪成短视频。项目无需订阅费用，适合内容创作者批量生产短视频素材。
+
+---
+
+### 9. Cursor Plugins
+
+**项目链接：** [cursor/plugins](https://github.com/cursor/plugins)
+
+Cursor 官方的插件规范和插件库。项目定义了 Cursor IDE 的扩展接口，提供了多个官方插件示例。开发者可通过该规范构建自定义 Cursor 插件，增强 AI 编程体验。
+
+---
+
+### 10. OpenUI
+
+**项目链接：** [thesysdev/openui](https://github.com/thesysdev/openui)
+
+OpenUI 是一个生成式 UI 的开放标准，定义了 AI 如何动态生成和调整用户界面。项目支持自然语言驱动 UI 渲染，适合构建高度交互式的 AI 驱动应用。
 
 ---
 
